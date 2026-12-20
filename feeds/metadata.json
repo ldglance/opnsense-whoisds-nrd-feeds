@@ -1,19 +1,18 @@
 {
-  "anchor_date": "2026-12-18",
+  "anchor_date": "2026-12-19",
   "archive_retention_days": 31,
   "domain_filtering": "none; all valid source domains are retained",
   "feeds": {
     "nrd-10days.txt": {
       "available_days": 10,
       "complete": true,
-      "domains": 699798,
-      "entries": 1399596,
+      "domains": 698975,
+      "entries": 1397950,
       "missing_dates": [],
       "requested_days": 10,
-      "sha256": "64549708ace2d7facf479e62c83e2c43313c8d88b0af98f476e80af471d2c65c",
-      "size_bytes": 23906978,
+      "sha256": "d6115744ea421464ab67069b187ec1fa831c68bf3a5933a42bf8b26d5918b4d0",
+      "size_bytes": 23805692,
       "source_dates": [
-        "2026-12-09",
         "2026-12-10",
         "2026-12-11",
         "2026-12-12",
@@ -22,22 +21,22 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "window_end_date": "2026-12-18",
-      "window_start_date": "2026-12-09"
+      "window_end_date": "2026-12-19",
+      "window_start_date": "2026-12-10"
     },
     "nrd-15days.txt": {
       "available_days": 15,
       "complete": true,
-      "domains": 1049108,
-      "entries": 2098216,
+      "domains": 1047791,
+      "entries": 2095582,
       "missing_dates": [],
       "requested_days": 15,
-      "sha256": "cfb31e6ce8c277f585f144c69d6f7420e0633b5469f85c5b4cfbb9f142ce724a",
-      "size_bytes": 35817184,
+      "sha256": "9a1d641662c37895bf72d57126e92499735d5d837a0dfd47d4e1692bd196ad75",
+      "size_bytes": 35712136,
       "source_dates": [
-        "2026-12-04",
         "2026-12-05",
         "2026-12-06",
         "2026-12-07",
@@ -51,22 +50,22 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "window_end_date": "2026-12-18",
-      "window_start_date": "2026-12-04"
+      "window_end_date": "2026-12-19",
+      "window_start_date": "2026-12-05"
     },
     "nrd-30days.txt": {
       "available_days": 30,
       "complete": true,
-      "domains": 2094701,
-      "entries": 4189402,
+      "domains": 2095736,
+      "entries": 4191472,
       "missing_dates": [],
       "requested_days": 30,
-      "sha256": "5d44b9e024198ba5c2f70d3dd24194e8f1828d220e60bda0def140a0d2b65d4e",
-      "size_bytes": 71776592,
+      "sha256": "97f9125e52f5fa35dea4b8c09121e5b3c6dea8c4e98eb55a73170c36f3051771",
+      "size_bytes": 72047980,
       "source_dates": [
-        "2026-11-19",
         "2026-11-20",
         "2026-11-21",
         "2026-11-22",
@@ -95,49 +94,50 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "window_end_date": "2026-12-18",
-      "window_start_date": "2026-11-19"
+      "window_end_date": "2026-12-19",
+      "window_start_date": "2026-11-20"
     },
     "nrd-3days.txt": {
       "available_days": 3,
       "complete": true,
-      "domains": 209976,
-      "entries": 419952,
+      "domains": 209964,
+      "entries": 419928,
       "missing_dates": [],
       "requested_days": 3,
-      "sha256": "5df4ccef374e7c1879b19d9d6044a198520ebfee9c9f5ffd5b45389902b2c028",
-      "size_bytes": 7074594,
+      "sha256": "b3d180944c03d4715b581b27756c7035a62a86fc07e53861e81afd987e7f9fec",
+      "size_bytes": 7101584,
       "source_dates": [
-        "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "window_end_date": "2026-12-18",
-      "window_start_date": "2026-12-16"
+      "window_end_date": "2026-12-19",
+      "window_start_date": "2026-12-17"
     },
     "nrd-5days.txt": {
       "available_days": 5,
       "complete": true,
-      "domains": 349942,
-      "entries": 699884,
+      "domains": 349720,
+      "entries": 699440,
       "missing_dates": [],
       "requested_days": 5,
-      "sha256": "bdf5d41d8ee9f595f43bec344123b4d0bfbe6281d8f309e0575c149fed223ecc",
-      "size_bytes": 11744322,
+      "sha256": "d422db4fd3a9139bbb1bf474dcab6b5c4f3975ffb596a5bbfb2fb903f2df56b1",
+      "size_bytes": 11712806,
       "source_dates": [
-        "2026-12-14",
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "window_end_date": "2026-12-18",
-      "window_start_date": "2026-12-14"
+      "window_end_date": "2026-12-19",
+      "window_start_date": "2026-12-15"
     }
   },
-  "generated_at_utc": "2026-12-19T13:46:39+00:00",
+  "generated_at_utc": "2026-12-20T13:46:42+00:00",
   "generated_with_minimum_domains": 1000,
   "schema_version": 1,
   "source": "WhoisDS NRD daily archives from the existing OPNsense plugin",
